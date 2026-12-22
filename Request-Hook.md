@@ -79,7 +79,7 @@ The struct's fields are write-once, so
 reassigning one raises `FrozenError`:
 
 ```ruby
-api.items { |it| it.url = 'https://elsewhere/' }
+api.items { it.url = 'https://elsewhere/' }
 # FrozenError: can't modify CRStruct method: :url
 ```
 
@@ -94,7 +94,7 @@ the actual Hash that will be handed to
 in the hook is sent:
 
 ```ruby
-api.items { |it| it.header['X-Trace'] = 'on' }
+api.items { it.header['X-Trace'] = 'on' }
 ```
 
 That makes the hook a reasonable place

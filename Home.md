@@ -92,8 +92,12 @@ and their kin — so ordinary operations
 on a client, like `Array(api)` or
 `File.path(api)`, behave as Ruby expects
 instead of issuing HTTP requests. A real
-API path with such a name can always be
-registered explicitly with `#add`.
+API path with such a name can be
+registered explicitly with `#add` (or
+mapped under another Ruby method name,
+like `api.add(:get_freeze, 'freeze')`,
+if it collides with an existing `WebApi`
+or `Object` method).
 
 ## Responses and errors
 
